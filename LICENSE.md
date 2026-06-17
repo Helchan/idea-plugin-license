@@ -1,19 +1,22 @@
-Copyright (c) 2026 Helchan
+Copyright © 2026 Helchan. All rights reserved.
 
-All Rights Reserved.
+This software, including all source code, binaries, documentation, and related materials (collectively, the “Software”), is proprietary to Helchan and is protected by applicable copyright and intellectual property laws.
 
-This software and its associated documentation are proprietary and confidential.
+Subject to the terms of this Agreement, Helchan grants you a limited, non-exclusive, non-transferable, revocable license to install and use the Software.
 
-A limited, non-exclusive, non-transferable, revocable license is granted solely for evaluation and trial purposes.
+You may not, without prior written permission from Helchan:
 
-Without prior written permission from the copyright holder, you may not:
+* Copy, reproduce, distribute, publish, sublicense, rent, lease, lend, sell, or otherwise transfer the Software;
+* Modify, adapt, translate, or create derivative works based on the Software;
+* Reverse engineer, decompile, disassemble, or otherwise attempt to derive the source code of the Software, except to the extent such restriction is prohibited by applicable law;
+* Remove, alter, or obscure any copyright, trademark, or proprietary notices contained in the Software.
 
-* copy, reproduce, modify, adapt, or create derivative works of the software;
-* distribute, publish, sublicense, rent, lease, lend, or sell the software;
-* reverse engineer, decompile, disassemble, or otherwise attempt to derive the source code of the software.
+All rights not expressly granted under this Agreement are reserved by Helchan.
 
-The copyright holder reserves all rights not expressly granted herein.
+Helchan may offer free, trial, subscription-based, or paid versions of the Software and reserves the right to modify licensing, pricing, features, or availability in future releases.
 
-The copyright holder may modify, suspend, discontinue, restrict access to, change licensing terms for, or introduce fees for this software at any time without prior notice.
+The Software is provided “AS IS”, without warranty of any kind, whether express, implied, statutory, or otherwise, including but not limited to warranties of merchantability, fitness for a particular purpose, and non-infringement.
 
-THIS SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.
+To the maximum extent permitted by applicable law, Helchan shall not be liable for any direct, indirect, incidental, special, consequential, or exemplary damages arising from or relating to the use of, or inability to use, the Software.
+
+By installing or using the Software, you acknowledge that you have read and agree to be bound by this Agreement.
